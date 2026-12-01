@@ -56,7 +56,7 @@ dependencies {
     // Jackson 3.1.4, a mesma linha 3.1 que o Spring Boot impõe; a 3.0.7 já exige o 3.2.
     implementation("com.networknt:json-schema-validator:3.0.9")
     // JWE (ECDH-ES + A256GCM) com JWS ES256 dentro: a decifra de atributo da URL.
-    implementation("com.nimbusds:nimbus-jose-jwt:10.10")
+    implementation("com.nimbusds:nimbus-jose-jwt:10.11")
     // O documento OpenAPI é escrito em YAML e servido também em JSON (versão do Jackson do Spring Boot).
     implementation("tools.jackson.dataformat:jackson-dataformat-yaml")
     // Motor de saída do replay/send: aceita o IP já validado (HttpHost com endereço) e mantém o nome no Host e no
