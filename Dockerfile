@@ -3,7 +3,7 @@
 
 # Os estágios frontend e backend rodam na plataforma de quem constrói, não na da imagem: os estáticos e o jar saem iguais
 # em qualquer arquitetura, e emulados (QEMU) são muito mais lentos.
-FROM --platform=$BUILDPLATFORM node:24-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS frontend
+FROM --platform=$BUILDPLATFORM node:24-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS frontend
 WORKDIR /src
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci --no-audit --no-fund
