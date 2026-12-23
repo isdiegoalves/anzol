@@ -85,9 +85,9 @@
 
 ## 7. Testes e guardas automáticas
 
-- Vitest (padrão do CLI) para componentes e serviços; Playwright para E2E e contrato; skill
-  `pdpj-bdd-tests`. Componentes do Material testados pelos harnesses do CDK
-  (`TestbedHarnessEnvironment`), não por seletor CSS interno.
+- Vitest (padrão do CLI) para componentes e serviços; Playwright para E2E e contrato.
+  Componentes do Material testados pelos harnesses do CDK (`TestbedHarnessEnvironment`), não
+  por seletor CSS interno.
 - Componentes de `ui/`, `shell/` e páginas com **Angular Testing Library**
   (`@testing-library/angular` + `@testing-library/user-event`), consultando por papel e nome
   acessível (`getByRole('separator', { name: 'Resize list and detail' })`): o teste cobra a

@@ -75,7 +75,7 @@
 |---|---|
 | Minimizar escopo de variáveis (EK 4) | Genérica, sem caso concreto; o code review normal pega |
 | `use` para fechar o corpo da requisição (EK 8) | O stream é do container Servlet, que fecha sozinho; não há recurso nosso para fechar |
-| "Escrever testes" (EK 9) | Já cobrado pelos critérios de cada item e pela skill `pdpj-bdd-tests` |
+| "Escrever testes" (EK 9) | Já cobrado pelos critérios de cada item |
 | Tipo de retorno explícito em função pública (EK 13) | Voltado a bibliotecas; num app de um módulo só não protege ninguém |
 | Visibilidade mínima com `internal` (EK 29) | Com um módulo Gradle só, `internal` equivale a `public` |
 | Fábrica no companion (EK 32–33) | Duplicava a extensão `toCapturedRequest()`; ficou uma forma só |
