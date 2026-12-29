@@ -1,7 +1,7 @@
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.spring") version "2.4.21"
-    id("org.springframework.boot") version "4.2.0"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.spring") version "2.5.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
     id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
     id("dev.detekt") version "2.0.0-alpha.6"
@@ -32,7 +32,7 @@ repositories {
 dependencyManagement {
     imports {
         // Spring AI 2.1.0 é compilado contra o Spring Boot 4.2.0 (o mesmo deste projeto) e o Spring Framework 7.1.0.
-        mavenBom("org.springframework.ai:spring-ai-bom:2.1.0")
+        mavenBom("org.springframework.ai:spring-ai-bom:2.1.1")
     }
 }
 
@@ -49,14 +49,14 @@ dependencies {
     // Cache dos templates de regra já compilados (versão do Spring Boot).
     implementation("com.github.ben-manes.caffeine:caffeine")
     // Templates das regras de resposta. Sem o Nashorn: helpers em JavaScript nunca são registrados.
-    implementation("com.github.jknack:handlebars:4.5.8") {
+    implementation("com.github.jknack:handlebars:4.6.1") {
         exclude(group = "org.openjdk.nashorn")
     }
     // JSON Schema da URL (drafts 7, 2019-09 e 2020-12) sobre o Jackson 3. A 3.0.6 é compilada com o
     // Jackson 3.1.4, a mesma linha 3.1 que o Spring Boot impõe; a 3.0.7 já exige o 3.2.
     implementation("com.networknt:json-schema-validator:3.0.9")
     // JWE (ECDH-ES + A256GCM) com JWS ES256 dentro: a decifra de atributo da URL.
-    implementation("com.nimbusds:nimbus-jose-jwt:10.10")
+    implementation("com.nimbusds:nimbus-jose-jwt:10.11.1")
     // O documento OpenAPI é escrito em YAML e servido também em JSON (versão do Jackson do Spring Boot).
     implementation("tools.jackson.dataformat:jackson-dataformat-yaml")
     // Motor de saída do replay/send: aceita o IP já validado (HttpHost com endereço) e mantém o nome no Host e no
